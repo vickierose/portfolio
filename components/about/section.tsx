@@ -18,13 +18,13 @@ export default function AboutSection({
   return (
     <section
       aria-labelledby={`${id}-title`}
-      className="grid gap-8 border-t-2 py-12 md:grid-cols-[minmax(0,336fr)_minmax(0,528fr)] md:gap-8"
+      className="grid gap-8 border-t border-border py-12 md:grid-cols-[minmax(0,336fr)_minmax(0,528fr)] md:gap-8"
     >
       <div>
         <p className="mb-6 font-mono text-xs uppercase md:text-sm">{label}</p>
         <h2
           id={`${id}-title`}
-          className="max-w-72 text-3xl leading-[1.17] font-extrabold tracking-tight md:text-4xl"
+          className="max-w-72 font-serif text-3xl leading-tight md:text-4xl"
         >
           {title}
         </h2>
@@ -38,3 +38,4 @@ export default function AboutSection({
     </section>
   );
 }
+

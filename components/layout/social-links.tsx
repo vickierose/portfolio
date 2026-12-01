@@ -5,7 +5,7 @@ export default function SocialLinks() {
     <div className="flex items-center gap-4 md:gap-6 lg:gap-8">
       <Link
         variant="social"
-        href="https://www.linkedin.com/in/viktoriia-chernyshuk-398a21145/"
+        href="https://www.linkedin.com/in/viktoriia-chernyshuk"
         target="_blank"
       >
         LinkedIn

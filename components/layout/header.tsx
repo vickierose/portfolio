@@ -4,9 +4,9 @@ import SocialLinks from "./social-links";
 
 export default function Header() {
   return (
-    <header className="flex h-18 items-center justify-between gap-7 border-b-2 md:h-16">
+    <header className="flex h-16 items-center justify-between gap-7 border-b border-border">
       <NextLink
-        className="text-3xl font-black tracking-tighter"
+        className="font-serif text-3xl leading-9"
         href="/"
         aria-label="Viktoriia Chernyshuk home"
       >

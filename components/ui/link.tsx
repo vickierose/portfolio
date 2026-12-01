@@ -1,10 +1,11 @@
-﻿import NextLink from "next/link";
+import NextLink from "next/link";
 import type { ComponentProps } from "react";
 
 const variants = {
-  navigation: "text-xs md:text-sm",
-  social: "text-xs md:text-sm",
-  cta: "inline-flex items-center gap-2 border-b-4 border-accent pb-1 text-lg hover:bg-accent hover:no-underline md:text-xl",
+  navigation: "text-sm leading-5 hover:text-accent",
+  social: "text-sm leading-5 hover:text-accent",
+  cta: "inline-flex w-fit items-center gap-1 text-base leading-6 md:text-xl md:leading-7 underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent",
+  hero: "inline-flex w-fit items-center gap-1 text-xl sm:text-2xl xl:text-3xl text-accent underline decoration-1 underline-offset-4 hover:decoration-2",
 };
 
 type LinkProps = ComponentProps<typeof NextLink> & {
@@ -21,23 +22,13 @@ export default function Link({
   children,
   ...props
 }: LinkProps) {
-  const style =
-    variant === "cta" && compact
-      ? "inline-flex items-center gap-2 border-b-4 border-accent pb-1 text-base hover:border-foreground hover:no-underline md:text-lg"
-      : variants[variant];
-
   return (
     <NextLink
-      className={`font-mono font-medium whitespace-nowrap uppercase ${style} ${className}`}
+      className={`font-sans font-normal whitespace-nowrap ${variants[variant]} ${compact ? "text-lg" : ""} ${className}`}
       {...props}
     >
       {children}
-      {arrow && (
-        <>
-          {" "}
-          <span aria-hidden="true">{"\u2197"}</span>
-        </>
-      )}
+      {/* {arrow && <span aria-hidden="true">{"\u2197"}</span>} */}
     </NextLink>
   );
 }

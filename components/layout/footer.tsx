@@ -3,9 +3,9 @@ import SocialLinks from "./social-links";
 
 export default function Footer() {
   return (
-    <footer className="flex flex-wrap items-center gap-5 border-t-2 py-8 md:gap-8 md:py-12">
+    <footer className="flex flex-wrap items-center gap-5 border-t border-border py-4 md:gap-8">
       <NextLink
-        className="text-3xl font-black tracking-tighter"
+        className="font-serif text-3xl leading-9"
         href="/"
         aria-label="Viktoriia Chernyshuk home"
       >
@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="ml-auto">
         <SocialLinks />
       </div>
-      <span className="font-mono text-xs font-semibold md:text-sm">2026</span>
+      <span className="text-sm leading-5">2026</span>
     </footer>
   );
 }

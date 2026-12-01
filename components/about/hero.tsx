@@ -1,5 +1,5 @@
-import Image from "next/image";
-import illustration from "@/public/illustration.png";
+
+
 
 export default function AboutHero() {
   return (
@@ -7,24 +7,12 @@ export default function AboutHero() {
       aria-labelledby="about-title"
       className="relative isolate py-12 md:pt-16"
     >
-      <div
-        className="pointer-events-none absolute inset-0 -z-10"
-        aria-hidden="true"
-      >
-        <Image
-          src={illustration}
-          alt=""
-          preload
-          sizes="640px"
-          className="hero-illustration absolute -right-64 top-0 h-120 w-160 max-w-none object-cover opacity-35 md:-right-52 md:h-125 md:opacity-100"
-        />
-      </div>
-      <p className="mb-8 font-mono text-xs uppercase md:text-sm">
+<p className="mb-8 font-mono text-xs uppercase md:text-sm">
         About / A little context
       </p>
       <h1
         id="about-title"
-        className="mb-8 text-[clamp(44px,8.8vw,96px)] leading-[.94] font-extrabold tracking-[-.06em]"
+        className="mb-8 font-serif text-5xl leading-none sm:text-7xl md:text-8xl"
       >
         Frontend engineer.
         <br />
@@ -52,3 +40,4 @@ export default function AboutHero() {
     </section>
   );
 }
+
