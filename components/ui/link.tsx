@@ -4,8 +4,8 @@ import type { ComponentProps } from "react";
 const variants = {
   navigation: "text-sm leading-5 hover:text-accent",
   social: "text-sm leading-5 hover:text-accent",
-  cta: "inline-flex w-fit items-center gap-1 text-base leading-6 md:text-xl md:leading-7 underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent",
-  hero: "inline-flex w-fit items-center gap-1 text-xl sm:text-2xl xl:text-3xl text-accent underline decoration-1 underline-offset-4 hover:decoration-2",
+  cta: "w-fit text-base leading-6 lg:text-xl lg:leading-7 underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent",
+  hero: "w-fit text-xl ml-1 sm:text-2xl xl:text-3xl text-accent underline decoration-1 underline-offset-4 hover:decoration-2",
 };
 
 type LinkProps = ComponentProps<typeof NextLink> & {
@@ -24,11 +24,16 @@ export default function Link({
 }: LinkProps) {
   return (
     <NextLink
-      className={`font-sans font-normal whitespace-nowrap ${variants[variant]} ${compact ? "text-lg" : ""} ${className}`}
+      className={`inline-flex items-center gap-1 font-sans whitespace-nowrap ${variants[variant]} ${compact ? "text-lg" : ""} ${className}`}
       {...props}
     >
       {children}
-      {/* {arrow && <span aria-hidden="true">{"\u2197"}</span>} */}
+      {arrow && (
+        <span
+          className="size-[1em] shrink-0 bg-current mask-[url(/arrow_outward.svg)] mask-contain mask-center mask-no-repeat"
+          aria-hidden="true"
+        />
+      )}
     </NextLink>
   );
 }

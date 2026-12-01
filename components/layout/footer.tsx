@@ -5,7 +5,7 @@ export default function Footer() {
   return (
     <footer className="flex flex-wrap items-center gap-5 border-t border-border py-4 md:gap-8">
       <NextLink
-        className="font-serif text-3xl leading-9"
+        className="font-serif font-bold text-3xl leading-9"
         href="/"
         aria-label="Viktoriia Chernyshuk home"
       >

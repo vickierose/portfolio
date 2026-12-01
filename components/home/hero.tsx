@@ -20,7 +20,7 @@ export default function Hero() {
           <br />
           Chernyshuk
         </h1>
-        <p className="mb-3 text-base leading-6 sm:mb-4 sm:text-xl sm:leading-7 lg:text-2xl lg:leading-8">
+        <p className="mb-3 ml-1 text-base leading-6 sm:mb-4 sm:text-xl sm:leading-7 lg:text-2xl lg:leading-8">
           Head for complexity.
           <br />
           Eye for detail.
