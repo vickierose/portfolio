@@ -30,7 +30,7 @@ export default function Hero() {
         </Link>
       </div>
       <Image
-        className="pointer-events-none mx-auto h-auto w-full max-w-3xl self-start select-none sm:-mt-15 md:col-span-7 md:col-start-6 md:row-start-1 md:mt-12 md:max-w-none lg:col-span-8 lg:col-start-5 lg:row-start-1 lg:mt-20 lg:max-w-none xl:col-span-9 xl:col-start-4 xl:mt-10"
+        className="pointer-events-none mx-auto h-auto w-full max-w-3xl self-start select-none sm:-mt-15 md:col-span-7 md:col-start-6 md:row-start-1 md:mt-12 md:max-w-none lg:col-span-8 lg:col-start-5 lg:row-start-1 lg:mt-16 lg:max-w-none 2xl:mt-10"
         src={illustration}
         alt="Blue-haired developer working on a laptop in a cozy armchair beside books, tea, and a candle"
         preload
